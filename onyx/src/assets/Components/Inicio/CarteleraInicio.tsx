@@ -1,4 +1,4 @@
-const carteleraInicio = () => {
+const CarteleraInicio = () => {
     return (
         <div>
             
@@ -6,4 +6,4 @@ const carteleraInicio = () => {
     );
 };
 
-export default carteleraInicio;
+export default CarteleraInicio;
