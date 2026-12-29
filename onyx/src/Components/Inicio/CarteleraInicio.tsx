@@ -1,7 +1,6 @@
 const carteleraInicio = () => {
     return (
         <div>
-            
         </div>
     );
 };
