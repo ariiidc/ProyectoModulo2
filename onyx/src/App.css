@@ -7,3 +7,25 @@ body {
   color: var(--text-primary);
   min-height: 100vh;
 }
+.mySwiper {
+  --swiper-navigation-color: var(--primary);
+}
+.boton-detalles{
+  background-color: var(--primary);
+  border: 2px solid var(--primary);
+
+}
+.boton-detalles:hover{
+  background-color: var(--secondary);
+  border: 2px solid var(--secondary);
+}
+.generosInicio{
+  color: var(--primary);
+}
+.corazonboton {
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-secondary);
+}
+.corazonboton:hover{
+  background-color: var(--bg-input);
+}
