@@ -3,7 +3,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import './styles.css';
 import { Navigation } from 'swiper/modules';
-const carteleraInicio = () => {
+const CarteleraInicio = () => {
     return (
         <div>
          <Swiper navigation={true} modules={[Navigation]} className="mySwiper">
@@ -21,4 +21,4 @@ const carteleraInicio = () => {
     );
 };
 
-export default carteleraInicio;
+export default CarteleraInicio;

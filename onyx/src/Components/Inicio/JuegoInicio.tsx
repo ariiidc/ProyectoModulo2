@@ -1,4 +1,4 @@
-const juegoInicio = () => {
+const JuegoInicio = () => {
     return (
         <div>
             
@@ -6,4 +6,4 @@ const juegoInicio = () => {
     );
 };
 
-export default juegoInicio;
+export default JuegoInicio;
