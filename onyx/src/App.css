@@ -29,3 +29,14 @@ body {
 .corazonboton:hover{
   background-color: var(--bg-input);
 }
+.juegosInicio{
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-secondary);
+}
+.juegosInicio:hover{
+ border:1px solid var(--primary-hover);
+ color: var(--primary-hover);
+}
+.juegoTxt{
+  color: var(--text-secondary);
+}
