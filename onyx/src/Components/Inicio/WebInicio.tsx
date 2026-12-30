@@ -3,7 +3,7 @@ import ListaInicio from "./ListaInicio";
 
 const WebInicio = () => {
     return (
-        <div className="inicio m-auto px-4">
+        <div className="inicio m-auto px-4 lg:max-w-6xl">
          <section>
             <CarteleraInicio></CarteleraInicio>
          </section>

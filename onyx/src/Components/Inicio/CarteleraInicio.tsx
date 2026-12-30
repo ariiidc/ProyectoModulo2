@@ -16,7 +16,7 @@ const CarteleraInicio = () => {
       <Swiper
         navigation={true}
         modules={[Navigation]}
-        className="mySwiper w-full max-w-230 rounded-2xl my-5"
+        className="mySwiper w-full max-w-full rounded-2xl my-5"
       >
         <SwiperSlide>
           <div>
