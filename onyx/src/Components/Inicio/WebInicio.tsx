@@ -9,7 +9,7 @@ const WebInicio = () => {
       </section>
       <section className="flex justify-between">
         <h3 className="font-bold text-xl">En tendencia</h3>
-        <button className=" font-bold btnCatalogo flex gap-2 items-center">Ver catálogo<LuMoveRight /></button>
+        <button className="font-bold btnCatalogo flex gap-2 items-center">Ver catálogo<LuMoveRight /></button>
       </section>
 
       <section>

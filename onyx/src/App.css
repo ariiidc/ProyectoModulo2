@@ -35,3 +35,13 @@ nav a.active{
 nav a:hover {
   color: var(--primary-hover);
 }
+.juegosInicio{
+  border:1px solid var(--border-secondary)
+}
+.juegosInicio:hover{
+  border: 1px solid var(--primary-hover);
+  color: var(--primary-hover);
+}
+.btnCatalogo{
+  color:var(--primary-hover);
+}
