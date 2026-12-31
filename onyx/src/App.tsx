@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-    <div className=' flex flex-col'>
+    <div className="flex w-full flex-col">
     <Navbar></Navbar>
     <WebInicio></WebInicio>
     </div>

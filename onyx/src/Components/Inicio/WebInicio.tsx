@@ -3,7 +3,7 @@ import ListaInicio from "./ListaInicio";
 import { LuMoveRight } from "react-icons/lu";
 const WebInicio = () => {
   return (
-    <div className="inicio m-auto px-4">
+    <div className="inicio mx-auto w-full min-w-0 max-w-238 px-4">
       <section>
         <CarteleraInicio></CarteleraInicio>
       </section>
