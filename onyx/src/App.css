@@ -29,6 +29,9 @@ body {
 .corazonboton:hover{
   background-color: var(--bg-input);
 }
-.btnCatalogo{
+nav a.active{
   color: var(--primary-hover);
-} 
+}
+nav a:hover {
+  color: var(--primary-hover);
+}
