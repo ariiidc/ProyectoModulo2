@@ -1,4 +1,4 @@
-const listaInicio = () => {
+const ListaInicio = () => {
     return (
         <div>
             
@@ -6,4 +6,4 @@ const listaInicio = () => {
     );
 };
 
-export default listaInicio;
+export default ListaInicio;
