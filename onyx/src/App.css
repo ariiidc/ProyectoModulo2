@@ -29,10 +29,10 @@ body {
 .corazonboton:hover{
   background-color: var(--bg-input);
 }
-nav a.active{
+nav li a.active{
   color: var(--primary-hover);
 }
-nav a:hover {
+nav li a:hover {
   color: var(--primary-hover);
 }
 .juegosInicio{

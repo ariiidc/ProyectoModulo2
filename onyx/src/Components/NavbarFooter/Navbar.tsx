@@ -40,7 +40,7 @@ const Navbar = () => {
                 </a>
               </li>
             </ul>
-            <a className="font-bold bg-(--primary) rounded-xl border-2 border-(--primary-hover) py-2 px-4 [&:hover]:bg-(--primary-hover)">
+            <a className=" font-bold bg-(--primary) rounded-xl border-2 border-(--primary-hover) py-2 px-4 [&:hover]:bg-(--primary-hover)">
               Iniciar Sesion
             </a>
           </div>
