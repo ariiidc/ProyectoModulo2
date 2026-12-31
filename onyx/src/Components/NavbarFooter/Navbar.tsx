@@ -6,7 +6,7 @@ const Navbar = () => {
   const [abierto, setAbierto] = useState<boolean>(false);
   return (
     <header className="bg-(--bg-secondary) border-b border-(--border-primary)">
-      <nav className="m-auto px-4 flex text-white items-center md:justify-between py-3">
+      <nav className="mx-auto w-full max-w-238 px-4 flex text-white items-center md:justify-between py-3">
         <div className="flex gap-4 flex-col w-full md:flex-row">
           <div className="flex justify-between">
             <NavLink to={"/"}>
@@ -31,18 +31,18 @@ const Navbar = () => {
                 <NavLink to={"/"}>Inicio</NavLink>
               </li>
               <li className="mb-3 md:mb-0">
-                <NavLink to="/Catalogo">Catálogo</NavLink>
+                <a>Catálogo</a>
               </li>
               <li className="mb-3 md:mb-0">
-                <NavLink to={"/Deseos"}className="flex items-center gap-1">
+                <a className="flex items-center gap-1">
                   <LuHeart />
                   Deseos (0)
-                </NavLink>
+                </a>
               </li>
             </ul>
-            <NavLink to={"/Login"} className="font-bold bg-(--primary) rounded-xl border-2 border-(--primary-hover) md:mr-3 py-2 px-4 [&:hover]:bg-(--primary-hover)">
+            <a className="font-bold bg-(--primary) rounded-xl border-2 border-(--primary-hover) py-2 px-4 [&:hover]:bg-(--primary-hover)">
               Iniciar Sesion
-            </NavLink>
+            </a>
           </div>
         </div>
       </nav>
